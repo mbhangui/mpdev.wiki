@@ -1,6 +1,6 @@
 # INTRODUCTION
 
-This page documents  manuals for mpdev. These manuals have been converted from the original UNIX man pages using [pandoc](https://pandoc.org/). This page and the conversion to markdown have been done using a script named `man2md`.
+This page documents 11 manuals for mpdev. These manuals have been converted from the original UNIX man pages using [pandoc](https://pandoc.org/). This page and the conversion to markdown have been done using a script named `man2md`.
 
 ### mpdev
 11 manuals  
