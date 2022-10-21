@@ -84,7 +84,6 @@ Known values for OPTION are:
     --version
 
       output version information
-    EE
 
 # EXAMPLES
 
