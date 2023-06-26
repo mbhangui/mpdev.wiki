@@ -43,27 +43,26 @@ Retry interval in seconds in case **mpd**(1) is down
 
 # HOOKS
 
-You can create scripts in $HOME/.mpdev directory. The default
-installation installs a script named $HOME/.mpdev/player for the uid
+You can create scripts in \$HOME/.mpdev directory. The default
+installation installs a script named \$HOME/.mpdev/player for the uid
 1000. The script does the following
 
--   scrobbles titles to last.fm and libre.fm. You have to create API
-    keys by running lastfm-scrobbler and librefm-scrobbler one time. You
-    can disable scrobbling by setting DISABLE_SCROBBLE environment
-    variable
+- scrobbles titles to last.fm and libre.fm. You have to create API keys
+  by running lastfm-scrobbler and librefm-scrobbler one time. You can
+  disable scrobbling by setting DISABLE_SCROBBLE environment variable
 
--   updates play counts in the sqlite stats.db and
-    \[RompR\](https://fatg3erman.github.io/RompR/) db. RompR db update
-    gets enabled only when you set the **ROMPR** environment variable.
-    All db updates get disabled if you set **NO_DB_UPDATE** environment
-    variable.
+- updates play counts in the sqlite stats.db and
+  \[RompR\](https://fatg3erman.github.io/RompR/) db. RompR db update
+  gets enabled only when you set the **ROMPR** environment variable. All
+  db updates get disabled if you set **NO_DB_UPDATE** environment
+  variable.
 
--   Synchronizes the ratings in the sticker (sqlite),
-    \[RompR\](https://fatg3erman.github.io/RompR/) (MySQL) and the stats
-    (sqlite) databases. It also initializes the rating to 3 when you
-    play an unrated song. RompR db update gets enabled only when you set
-    the **ROMPR** environment variable. All db updates get disabled if
-    you set **NO_DB_UPDATE** environment variable.
+- Synchronizes the ratings in the sticker (sqlite),
+  \[RompR\](https://fatg3erman.github.io/RompR/) (MySQL) and the stats
+  (sqlite) databases. It also initializes the rating to 3 when you play
+  an unrated song. RompR db update gets enabled only when you set the
+  **ROMPR** environment variable. All db updates get disabled if you set
+  **NO_DB_UPDATE** environment variable.
 
 You can put your own script named \`player\` in this directory. In fact
 **mpdev**(1) can run specific hooks for specific types of mpd events. A
@@ -76,8 +75,8 @@ installation will put the following scripts
     mixer     - This gets executed when you change the mixer volume
     output    - This gets executed when you enable or disable any output
 
-Below is a list of of events and corresping hooks that will be executed
-if available.
+Below is a list of of events and corresponding hooks that will be
+executed if available.
 
 | MPD EVENT \| Hook script                           |     |
 |:---------------------------------------------------|:----|
@@ -100,21 +99,21 @@ if available.
 
 The hooks are passed the following arguments
 
--   mpd-event - Passed when the above events listed, apart from
-    SONG_CHANGE happen.
+- mpd-event - Passed when the above events listed, apart from
+  SONG_CHANGE happen.
 
--   player-event - Passed to \~/.mpdev/playpause when you play/pause
-    player
+- player-event - Passed to \~/.mpdev/playpause when you play/pause
+  player
 
--   playlist-event - Passed to \~/.mpdev/playlist when the playlist
-    changes
+- playlist-event - Passed to \~/.mpdev/playlist when the playlist
+  changes
 
--   now-playing - Passed to \~/.mpdev/player when a song starts playing
+- now-playing - Passed to \~/.mpdev/player when a song starts playing
 
--   end-song - Passed to \~/.mpdev/player when a song finishes playing
+- end-song - Passed to \~/.mpdev/player when a song finishes playing
 
--   output-event - Passed to \~/.mpdev/output script when any device
-    outputs are enabled or disabled
+- output-event - Passed to \~/.mpdev/output script when any device
+  outputs are enabled or disabled
 
 # Environment Variables
 
@@ -142,13 +141,14 @@ The hooks are passed the following arguments
     VOLUME             - Set during startup and when you change mixer volume.
                          This indicates the volume level as a percentage.
 
-if *$HOME/.config/lastfm-scrobbler* & *$HOME/.config/librefm-scrobbler*
-are present, **mpdev**(1) sets SCROBBLER_LASTFM and SCROBBLER_LIBREFM
-environment variables respectively. These get created when you create
-API keys for lastfm, librefm by running lastfm-scrobbler and
-librefm-scrobbler one time with --connect argument.
+if *\$HOME/.config/lastfm-scrobbler* &
+*\$HOME/.config/librefm-scrobbler* are present, **mpdev**(1) sets
+SCROBBLER_LASTFM and SCROBBLER_LIBREFM environment variables
+respectively. These get created when you create API keys for lastfm,
+librefm by running lastfm-scrobbler and librefm-scrobbler one time with
+--connect argument.
 
-**mpdev**(1) also runs OUTPUT_EVENT on startup ($HOME/.mpdev/output),
+**mpdev**(1) also runs OUTPUT_EVENT on startup (\$HOME/.mpdev/output),
 with the argument output-initialize. This allows you to store
 information for devices configured in your **mpd.conf**(5). If any
 output changes, the environment variable OUTPUT_CHANGED is set in the
@@ -219,7 +219,7 @@ Copyright
 2020
 Manvendra
 Bhangui
-\<mpdev@indimail.org>
+\<mpdev@indimail.org\>
 Free
 use
 of
@@ -241,4 +241,4 @@ License
 AUTHOR
 Manvendra
 Bhangui
-\<manvendra@indimail.org>
+\<manvendra@indimail.org\>

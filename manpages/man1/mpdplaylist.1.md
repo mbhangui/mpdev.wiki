@@ -20,7 +20,7 @@ option tosave the result to a playlist in the mpd(1)
 *playlist_directory* configured in mpd.conf(5).
 
 If no options are given, **mdplaylist** can use the file
-$HOME/.mpdplaylist.options to use default options. You can use
+\$HOME/.mpdplaylist.options to use default options. You can use
 --options-file=*file* to load options from *file*
 
 # OPTIONS

@@ -106,14 +106,14 @@ https://github.com/mbhangui/mpdev/issues
 
 # COPYRIGHT
 
-Copyright (c) 2020 Manvendra Bhangui \<mpdev@indimail.org>
+Copyright (c) 2020 Manvendra Bhangui \<mpdev@indimail.org\>
 
 Free use of this software is granted under the terms of the GNU General
 Public License (GPLv2).
 
 # AUTHOR
 
-Manvendra Bhangui \<manvendra@indimail.org>
+Manvendra Bhangui \<manvendra@indimail.org\>
 
 # SEE ALSO
 mpd(1)
