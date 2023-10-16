@@ -35,6 +35,10 @@ song's karma by any value as per your whims and fancy.
 
 Known values for OPTION are:
 
+    --love
+      mark scrobble as loved on lastfm, librefm. If this option is given, all
+      other options are ignored
+
     --value=karma_value
       Set karma to karma_value. If not set, karma_value is set as 50
 

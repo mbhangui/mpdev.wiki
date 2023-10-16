@@ -119,30 +119,50 @@ Known values for OPTION are:
 
 # EXAMPLES
 
+    Load a playlist as defined in ~/.mpdplaylist.options
+    mpdplaylist
+
+    Load a playlist as defined in ~/.mpdplaylist.new
+    mpdplaylist --options-file=~/.mpdplaylist.new
+
     List all songs added in the last 3 days
     mpdplaylist --new=3
 
-    List all songs belonging to Hindi genre, having a rting of 6 & greater (on a scale of 10),
-    from the year 1970 to the year 2000. Sort the result on the last_played field in
-    ascendning order and in descending order of the rating field.
+    List all songs belonging to Hindi genre, having a rting of 6 &
+    greater (on a scale of 10), from the year 1970 to the year 2000. Sort the
+    result on the last_played field in ascendning order and in descending
+    order of the rating field.
+
     mpdplaylist --fromyear=1970 --toyear=2000 --incgenre="Hindi" --minrating=6 --oldfirst --popular
 
-    List all songs in the genre 'Heavy Metal' and 'Hard Rock', added in the last 30 days
+    List all songs in the genre 'Heavy Metal' and 'Hard Rock', added in the
+    last 30 days
+
     mpdplaylist --incgenre="Heavy Metal, Hard Rock" --new=30
 
     List all songs heard in the last 10 days
+
     mpdplaylist --daysheard=10
 
     List all songs not heard in the last 20 days
+
     mpdplaylist --daysnotheard=20
 
     List all songs which have never been heard
+
     mpdplaylist --daysnotheard=0
 
-    List all songs not heard in the last 20 days order by last played with the last played at top
+    List all songs added in the last 1 year but have never been heard
+
+    mpdplaylist --new=365 --daysnotheard=0
+
+    List all songs not heard in the last 20 days order by last played with the
+    last played at top
+
     mpdplaylist --oldfirst --daysnotheard=20
 
     Save the output in the mpd playlist new
+
     mpdplaylist --incgenre="Heavy Metal, Hard Rock" --new=30 --playlist=new
 
 # RETURN VALUE
