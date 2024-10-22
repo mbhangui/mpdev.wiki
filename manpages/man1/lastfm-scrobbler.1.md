@@ -36,8 +36,14 @@ bourne shell script.
     Scrobbling:
         --artist --track --duration
 
+    Trackinfo
+        --info --artist --track
+
     Love:
         --love --artist --track --duration
+
+    UnLove:
+        --unlove --artist --track --duration
 
     Update Current Song:
         --update --artist --track --duration
@@ -57,7 +63,7 @@ You need to have your own \[last.fm API keys\]
     $ lastfm-scrobbler --connect --api_key="abc123" --api_sec="xyz890"
 
 After you have added the connection you should have a
-\`lastfm-scrobbler.conf\` file in \`\~/.config/lastfm-scrobbler/\`
+\`lastfm-scrobbler.conf\` file in \`~/.config/lastfm-scrobbler/\`
 
 Other examples:
 

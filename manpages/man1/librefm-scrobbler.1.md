@@ -36,8 +36,14 @@ bourne shell script.
     Scrobbling:
         --artist --track --duration
 
+    Trackinfo
+        --info --artist --track
+
     Love:
         --love --artist --track --duration
+
+    UnLove:
+        --unlove --artist --track --duration
 
     Update Current Song:
         --update --artist --track --duration
@@ -58,7 +64,7 @@ API key works for libre.fm
     $ librefm-scrobbler --connect --api_key="abc123" --api_sec="xyz890"
 
 After you have added the connection you should have a
-\`librefm-scrobbler.conf\` file in \`\~/.config/librefm-scrobbler/\`
+\`librefm-scrobbler.conf\` file in \`~/.config/librefm-scrobbler/\`
 
 Other examples:
 

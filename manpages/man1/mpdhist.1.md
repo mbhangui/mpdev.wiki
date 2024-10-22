@@ -25,5 +25,4 @@ Known values for OPTION are:
       display this help and exit
 
 # SEE ALSO
-[romprhist(1)](https://github.com/mbhangui/mpdev/wiki/romprhist.1),
-[mpdev(1)](https://github.com/mbhangui/mpdev/wiki/mpdev.1),
+[mpdev(1)](https://github.com/mbhangui/mpdev/wiki/mpdev.1)

@@ -51,18 +51,12 @@ installation installs a script named \$HOME/.mpdev/player for the uid
   by running lastfm-scrobbler and librefm-scrobbler one time. You can
   disable scrobbling by setting DISABLE_SCROBBLE environment variable
 
-- updates play counts in the sqlite stats.db and
-  \[RompR\](https://fatg3erman.github.io/RompR/) db. RompR db update
-  gets enabled only when you set the **ROMPR** environment variable. All
-  db updates get disabled if you set **NO_DB_UPDATE** environment
-  variable.
+- updates play counts in the sqlite stats.db. All db updates get
+  disabled if you set **NO_DB_UPDATE** environment variable.
 
-- Synchronizes the ratings in the sticker (sqlite),
-  \[RompR\](https://fatg3erman.github.io/RompR/) (MySQL) and the stats
-  (sqlite) databases. It also initializes the rating to 3 when you play
-  an unrated song. RompR db update gets enabled only when you set the
-  **ROMPR** environment variable. All db updates get disabled if you set
-  **NO_DB_UPDATE** environment variable.
+- Synchronizes the ratings in the sticker (sqlite). It also initializes
+  the rating to 3 when you play an unrated song. All db updates get
+  disabled if you set **NO_DB_UPDATE** environment variable.
 
 You can put your own script named \`player\` in this directory. In fact
 **mpdev**(1) can run specific hooks for specific types of mpd events. A
@@ -78,41 +72,39 @@ installation will put the following scripts
 Below is a list of of events and corresponding hooks that will be
 executed if available.
 
-| MPD EVENT \| Hook script                           |     |
-|:---------------------------------------------------|:----|
-| SONG_CHANGE \| \~/.mpdev/player                    |     |
-| PLAY/PAUSE \| \~/.mpdev/playpause                  |     |
-| STICKER_EVENT \| \~/.mpdev/sticker                 |     |
-| MIXER_EVENT \| \~/.mpdev/mixer                     |     |
-| OUTPUT_EVENT \| \~/.mpdev/output                   |     |
-| OPTIONS_EVENT \| \~/.mpdev/options                 |     |
-| UPDATE_EVENT \| \~/.mpdev/update                   |     |
-| DATABASE_EVENT \| \~/.mpdev/database               |     |
-| PLAYLIST_EVENT \| \~/.mpdev/playlist               |     |
-| STORED_PLAYLIST_EVENT \| \~/.mpdev/stored_playlist |     |
-| PARTITION_EVENT \| \~/.mpdev/partition             |     |
-| SUBSCRIPTION_EVENT \| \~/.mpdev/subscription       |     |
-| MESSAGE_EVENT \| \~/.mpdev/message                 |     |
-| MOUNT_EVENT \| \~/.mpdev/mount                     |     |
-| NEIGHBOUR_EVENT \| \~/.mpdev/neighbour             |     |
-| CUSTOM_EVENT \| \~/.mpdev/custom                   |     |
+| MPD EVENT \| Hook script                          |     |
+|:--------------------------------------------------|:----|
+| SONG_CHANGE \| ~/.mpdev/player                    |     |
+| PLAY/PAUSE \| ~/.mpdev/playpause                  |     |
+| STICKER_EVENT \| ~/.mpdev/sticker                 |     |
+| MIXER_EVENT \| ~/.mpdev/mixer                     |     |
+| OUTPUT_EVENT \| ~/.mpdev/output                   |     |
+| OPTIONS_EVENT \| ~/.mpdev/options                 |     |
+| UPDATE_EVENT \| ~/.mpdev/update                   |     |
+| DATABASE_EVENT \| ~/.mpdev/database               |     |
+| PLAYLIST_EVENT \| ~/.mpdev/playlist               |     |
+| STORED_PLAYLIST_EVENT \| ~/.mpdev/stored_playlist |     |
+| PARTITION_EVENT \| ~/.mpdev/partition             |     |
+| SUBSCRIPTION_EVENT \| ~/.mpdev/subscription       |     |
+| MESSAGE_EVENT \| ~/.mpdev/message                 |     |
+| MOUNT_EVENT \| ~/.mpdev/mount                     |     |
+| NEIGHBOUR_EVENT \| ~/.mpdev/neighbour             |     |
+| CUSTOM_EVENT \| ~/.mpdev/custom                   |     |
 
 The hooks are passed the following arguments
 
 - mpd-event - Passed when the above events listed, apart from
   SONG_CHANGE happen.
 
-- player-event - Passed to \~/.mpdev/playpause when you play/pause
-  player
+- player-event - Passed to ~/.mpdev/playpause when you play/pause player
 
-- playlist-event - Passed to \~/.mpdev/playlist when the playlist
-  changes
+- playlist-event - Passed to ~/.mpdev/playlist when the playlist changes
 
-- now-playing - Passed to \~/.mpdev/player when a song starts playing
+- now-playing - Passed to ~/.mpdev/player when a song starts playing
 
-- end-song - Passed to \~/.mpdev/player when a song finishes playing
+- end-song - Passed to ~/.mpdev/player when a song finishes playing
 
-- output-event - Passed to \~/.mpdev/output script when any device
+- output-event - Passed to ~/.mpdev/output script when any device
   outputs are enabled or disabled
 
 # Environment Variables
@@ -195,8 +187,7 @@ sqlite3(1)
 [mpdev_rename(1)](https://github.com/mbhangui/mpdev/wiki/mpdev_rename.1),
 [mpdev_update(1)](https://github.com/mbhangui/mpdev/wiki/mpdev_update.1),
 [mpdplaylist(1)](https://github.com/mbhangui/mpdev/wiki/mpdplaylist.1),
-[romprhist(1)](https://github.com/mbhangui/mpdev/wiki/romprhist.1),
-[transfer_play(1)](https://github.com/mbhangui/mpdev/wiki/transfer_play.1),
+[transfer_play(1)](https://github.com/mbhangui/mpdev/wiki/transfer_play.1)
 -
 https://github.com/mbhangui/mpdev/
 #

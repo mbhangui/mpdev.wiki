@@ -36,11 +36,17 @@ Known values for OPTION are:
     --toyear=To Year
       Year in YYYY format
 
-    --incgenre=Genre List to be included
+    --includegenre=Genre List to be included
       comma separated list of genre.
 
-    --exlgenre=Genre List to be excluded
+    --excludegenre=Genre List to be excluded
       comma separated list of genre
+
+    --includeartist=Artist List to be included
+      comma separated list of artist.
+
+    --excludeartist=Artist List to be excluded
+      comma separated list of artist
 
     --minrating=Minimum Rating (value from 0 to 10, or -1 for unrated songs)
 
@@ -133,12 +139,12 @@ Known values for OPTION are:
     result on the last_played field in ascendning order and in descending
     order of the rating field.
 
-    mpdplaylist --fromyear=1970 --toyear=2000 --incgenre="Hindi" --minrating=6 --oldfirst --popular
+    mpdplaylist --fromyear=1970 --toyear=2000 --includegenre="Hindi" --minrating=6 --oldfirst --popular
 
     List all songs in the genre 'Heavy Metal' and 'Hard Rock', added in the
     last 30 days
 
-    mpdplaylist --incgenre="Heavy Metal, Hard Rock" --new=30
+    mpdplaylist --includegenre="Heavy Metal, Hard Rock" --new=30
 
     List all songs heard in the last 10 days
 
@@ -163,7 +169,7 @@ Known values for OPTION are:
 
     Save the output in the mpd playlist new
 
-    mpdplaylist --incgenre="Heavy Metal, Hard Rock" --new=30 --playlist=new
+    mpdplaylist --includegenre="Heavy Metal, Hard Rock" --new=30 --playlist=new
 
 # RETURN VALUE
 

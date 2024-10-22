@@ -1,9 +1,9 @@
 # INTRODUCTION
 
-This page documents 12 manuals for mpdev. These manuals have been converted from the original UNIX man pages using [pandoc](https://pandoc.org/). This page and the conversion to markdown have been done using a script named `man2md`.
+This page documents 11 manuals for mpdev. These manuals have been converted from the original UNIX man pages using [pandoc](https://pandoc.org/). This page and the conversion to markdown have been done using a script named `man2md`.
 
 ### mpdev
-12 manuals  
+11 manuals  
 
 [karma (1)](https://github.com/mbhangui/mpdev/wiki/karma.1) - Set song's karma  
 [lastfm-scrobbler (1)](https://github.com/mbhangui/mpdev/wiki/lastfm-scrobbler.1) - lastfm scrobbler  
@@ -14,7 +14,6 @@ This page documents 12 manuals for mpdev. These manuals have been converted from
 [mpdev\_update (1)](https://github.com/mbhangui/mpdev/wiki/mpdev_update.1) - Update stats, sticker sqlite db from mpd database  
 [mpdhist (1)](https://github.com/mbhangui/mpdev/wiki/mpdhist.1) - Display History of Last played songs  
 [mpdplaylist (1)](https://github.com/mbhangui/mpdev/wiki/mpdplaylist.1) - Generate playlist for Music Player Daemon  
-[romprhist (1)](https://github.com/mbhangui/mpdev/wiki/romprhist.1) - update ratings in stats, , sticker db or both from RompR player  
 [songi (1)](https://github.com/mbhangui/mpdev/wiki/songi.1) - Display song's information in stats.db  
 [transfer\_play (1)](https://github.com/mbhangui/mpdev/wiki/transfer_play.1) - Transfer mpd playlist from one host to another  
   
