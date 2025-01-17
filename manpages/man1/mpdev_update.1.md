@@ -92,6 +92,8 @@ Examples 1. create stats.db in the current directory
 
 2\. Update stats.db in the current directory and add 6 new songs
 
+<!-- -->
+
     $ mpdev_update -S -j -t -D 0 -d stats.db
     Processed 42636 rows, Failures 0 rows, Updated 6 rows
 
